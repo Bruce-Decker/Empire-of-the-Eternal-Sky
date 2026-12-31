@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 140e67cacead349769a942fa968f2f0f, type: 3}
+  m_Name: Battlefield_Steppe
+  m_EditorClassIdentifier: EternalSky.Runtime::EternalSky.Core.BattlefieldSettings
+  mapSize: {x: 500, y: 500}
+  sceneryMargin: 250
+  seed: 1206
+  playableRelief: 1.5
+  sceneryHillHeight: 14
+  rockCount: 160
+  shrubCount: 320
+  treeCount: 140
+  clearCentreRadius: 75

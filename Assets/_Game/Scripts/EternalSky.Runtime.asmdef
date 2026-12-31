@@ -1,0 +1,6 @@
+{
+    "name": "EternalSky.Runtime",
+    "rootNamespace": "EternalSky",
+    "references": ["EternalSky.Simulation", "Unity.InputSystem", "UnityEngine.UI"],
+    "autoReferenced": true
+}

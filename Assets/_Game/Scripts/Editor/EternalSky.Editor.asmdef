@@ -1,0 +1,7 @@
+{
+    "name": "EternalSky.Editor",
+    "rootNamespace": "EternalSky.EditorTools",
+    "references": ["EternalSky.Simulation", "EternalSky.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

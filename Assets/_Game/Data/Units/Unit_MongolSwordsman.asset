@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 280a11c1e15cf4d62bcf2b3a8040b076, type: 3}
+  m_Name: Unit_MongolSwordsman
+  m_EditorClassIdentifier: EternalSky.Runtime::EternalSky.Units.UnitDefinition
+  displayName: Mongol Swordsman
+  weaponType: 0
+  viewPrefab: {fileID: 2775917124815586690, guid: 5bc166f8e2f25457b8bc6ecf087c1787, type: 3}
+  maxHealth: 100
+  maxStamina: 100
+  startingMorale: 75
+  moveSpeed: 3.5
+  attackDamage: 13
+  attackRange: 1.4
+  attacksPerSecond: 0.8
+  armor: 3
+  visionRange: 40
